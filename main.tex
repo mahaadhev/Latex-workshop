@@ -1,0 +1,121 @@
+\documentclass[12pt]{article}
+\usepackage{amsmath, amssymb}
+\usepackage[a4paper, margin=1in]{geometry}
+\usepackage{tikz}
+
+\title{General Physics Equation Sheet}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section{Kinematics}
+\begin{align}
+v &= u + at \\
+s &= ut + \frac{1}{2}at^2 \\
+v^2 &= u^2 + 2as \\
+s &= \frac{(u+v)}{2}t
+\end{align}
+
+\section{Dynamics}
+\begin{align}
+F &= ma \\
+W &= mg \\
+f &= \mu N
+\end{align}
+
+\section{Work, Energy, Power}
+\begin{align}
+W &= Fd\cos\theta \\
+KE &= \frac{1}{2}mv^2 \\
+PE &= mgh \\
+P &= \frac{W}{t}
+\end{align}
+
+\section{Momentum}
+\begin{align}
+p &= mv \\
+F &= \frac{dp}{dt} \\
+\text{Impulse} &= Ft = \Delta p
+\end{align}
+
+\section{Circular Motion}
+\begin{align}
+v &= r\omega \\
+a_c &= \frac{v^2}{r} = r\omega^2 \\
+F_c &= \frac{mv^2}{r}
+\end{align}
+
+\section{Gravitation}
+\begin{align}
+F &= G\frac{m_1 m_2}{r^2} \\
+g &= \frac{GM}{r^2} \\
+U &= -G\frac{m_1 m_2}{r}
+\end{align}
+
+\section{Oscillations}
+\begin{align}
+F &= -kx \\
+\omega &= \sqrt{\frac{k}{m}} \\
+T &= 2\pi \sqrt{\frac{m}{k}}
+\end{align}
+
+\section{Waves}
+\begin{align}
+v &= f\lambda \\
+y &= A\sin(\omega t - kx)
+\end{align}
+
+\section{Thermodynamics}
+\begin{align}
+Q &= mc\Delta T \\
+Q &= mL \\
+PV &= nRT \\
+\Delta U &= Q - W
+\end{align}
+
+\section{Electricity}
+\begin{align}
+V &= IR \\
+P &= VI = I^2R = \frac{V^2}{R} \\
+C &= \frac{Q}{V}
+\end{align}
+
+\section{Electrostatics}
+\begin{align}
+F &= k\frac{q_1 q_2}{r^2} \\
+E &= \frac{F}{q} = k\frac{q}{r^2} \\
+V &= k\frac{q}{r}
+\end{align}
+
+\section{Magnetism}
+\begin{align}
+F &= qvB\sin\theta \\
+F &= BIL\sin\theta \\
+\Phi &= BA\cos\theta
+\end{align}
+
+\section{Optics}
+\begin{align}
+\frac{1}{f} &= \frac{1}{v} + \frac{1}{u} \\
+m &= \frac{v}{u} \\
+n &= \frac{c}{v}
+\end{align}
+
+\section{Modern Physics}
+\begin{align}
+E &= mc^2 \\
+E &= hf \\
+\lambda &= \frac{h}{p}
+\end{align}
+
+
+\begin{tikzpicture}
+    \node[draw, fill=green!30, minimum width=2.5cm, minimum height=1cm, rounded corners] (data) at (0,0) {Data};
+    \node[draw, fill=white, minimum width=2.5cm, minimum height=1cm, rounded corners] (fit) at (4.5,0) {Fit};
+    \node[draw, fill=yellow!30, minimum width=2.5cm, minimum height=1cm, rounded corners] (plot) at (9,0) {Plot};
+\end{tikzpicture}
+
+\end{document}
